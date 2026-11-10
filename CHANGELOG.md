@@ -11,7 +11,7 @@
 
 - Consolidate the current implementation for a local source release; clean UI consumer checks passed; native/mobile gates and the full-project UI test failures remain open.
 
-## Unreleased — PanelManager MVP (2026-10-16)
+## Historical PanelManager MVP (included in 0.1.0; 2026-10-16)
 - Replace direct Retry prefab references with Addressables address strings in root, installer, feature and panel gateway; samples use local UI/ConnectionRetryPanel and UI/ConnectionRetryDiagnosticsPanel keys.
 - Add optional scene-entry check and development offline-on-entry checkbox to ConnectivityRoot, plus CheckConnectivityAsync, CheckConnectionAsync and ExecuteWhenConnectedAsync helpers.
 - Add ConnectivityRoot development simulation controls and optional Inspector buttons for loss/recovery, timeout, live gateway and action cancellation; no bootstrap gate.
