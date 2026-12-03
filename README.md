@@ -1,5 +1,20 @@
 # Dreamy Connectivity
 
+<!-- DREAMY-QUICKSTART:START -->
+## Dùng nhanh
+
+Bản đồ API đọc từ source; xem signature tại file được dẫn trước khi gọi. Các thao tác dưới đây không thay thế hướng dẫn tích hợp hoặc bằng chứng runtime.
+
+- [`ConnectivityService.CheckAsync`](Runtime/Domain/ConnectivityService.cs)
+- [`ConnectivityService.Invalidate`](Runtime/Domain/ConnectivityService.cs)
+
+**Asmdef:** `Dreamy.Connectivity.Unity`, `Dreamy.Connectivity.Runtime`.
+
+**Dependency:** `com.cysharp.unitask` ≥ 2.5.10, `com.unity.modules.unitywebrequest` ≥ 1.0.0, `com.unity.modules.androidjni` ≥ 1.0.0.
+
+Cài dependency trước khi import sample. Khởi tạo tại composition root, truyền dependency xuống consumer; owner giải phóng subscription/tác vụ/handle khi kết thúc. Đọc README đầy đủ để chọn integration/sample đúng owner.
+<!-- DREAMY-QUICKSTART:END -->
+
 Reusable connectivity checks, foreground action recovery and Android/iOS settings.
 Version `0.1.1`, Unity 6000.0+. Domain is engine independent; gateways and UI are replaceable.
 
